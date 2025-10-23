@@ -1,0 +1,25 @@
+
+
+.form{
+  border: 2px solid burlywood;
+ margin-left: 450px;
+  width: 400px;
+  height: 200px;
+  text-align: center;
+padding: 20px;
+font-size: 20px;
+}
+Button{
+ background-color: cornflowerblue;
+
+color: aliceblue; font-weight: bold;
+ border: none;
+ border-radius: 20px;
+  height: 40px;
+  width: 90px;
+}
+a{
+  color: rgb(177, 40, 131);
+  text-decoration:underline ;
+}
+
